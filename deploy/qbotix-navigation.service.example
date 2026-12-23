@@ -1,0 +1,19 @@
+[Unit]
+Description=QBOTIX sensing and disarmed navigation
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=rover2027
+WorkingDirectory=/home/rover2027/irc_rover_ws_QBOTIX
+Environment=QB_ROS_DOMAIN_ID=0
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/rover2027/irc_rover_ws_QBOTIX/scripts/run.sh navigation
+# A crash must be investigated, not automatically rearm/relocalize against a changed map.
+Restart=no
+KillSignal=SIGINT
+TimeoutStopSec=15
+
+[Install]
+WantedBy=multi-user.target

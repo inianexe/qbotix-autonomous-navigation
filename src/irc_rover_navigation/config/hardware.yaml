@@ -1,0 +1,23 @@
+# Geometry is derived from rover_final_assembly_final.urdf, including its front mount.
+# Confirm its zero-joint arm pose and physical sensor origin before enabling motors.
+geometry_confirmed: false
+drive_calibrated: false
+terrain_calibrated: false
+# T_IMU_LIDAR: must match mid360.yaml mapping.extrinsic_T/R exactly.
+# Mounting orientation is read from URDF; these are INTERNAL sensor extrinsics.
+imu_to_lidar_xyz: [-0.011, -0.02329, 0.04412]
+imu_to_lidar_rpy: [0.0, 0.0, 0.0]
+footprint_padding: 0.08
+# URDF ground height is calculated from wheel collision geometry, not this file.
+# SI adapter: normalized firmware effort = velocity / measured_velocity_per_unit.
+linear_mps_per_unit: 1.0
+angular_rps_per_unit: 1.0
+max_normalized_output: 0.15
+# Autonomy also has half the manual effort ceiling during commissioning.
+autonomous_effort_fraction: 0.5
+# Firmware contract: normalized Twist input with a local <=500 ms stop watchdog.
+firmware_watchdog_confirmed: false
+autonomous_max_linear: 0.15
+autonomous_max_angular: 0.30
+manual_max_linear: 0.30
+manual_max_angular: 0.50

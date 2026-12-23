@@ -1,0 +1,21 @@
+[Unit]
+Description=QBOTIX ESP32 micro-ROS serial agent
+After=network-online.target
+
+[Service]
+Type=simple
+User=rover2027
+SupplementaryGroups=dialout
+WorkingDirectory=/home/rover2027/irc_rover_ws_QBOTIX
+Environment=QB_ROS_DOMAIN_ID=0
+Environment=QB_AGENT_SETUP=/home/rover2027/microros_ws/install/setup.bash
+Environment=QB_SERIAL_DEVICE=/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0
+Environment=QB_SERIAL_BAUD=115200
+ExecStart=/home/rover2027/irc_rover_ws_QBOTIX/scripts/run.sh agent
+Restart=on-failure
+RestartSec=2
+KillSignal=SIGINT
+TimeoutStopSec=10
+
+[Install]
+WantedBy=multi-user.target

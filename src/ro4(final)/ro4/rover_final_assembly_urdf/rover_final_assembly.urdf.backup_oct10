@@ -1,0 +1,1704 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="rover_final_assembly">
+  <material name="chassis_gray">
+    <color rgba="0.6 0.6 0.6 1.0" />
+  </material>
+  <material name="wheel_orange">
+    <color rgba="0.9 0.4 0.1 1.0" />
+  </material>
+  <material name="arm_black">
+    <color rgba="0.2 0.2 0.2 1.0" />
+  </material>
+  <material name="aluminum_silver">
+    <color rgba="0.8 0.8 0.8 1.0" />
+  </material>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="75.223" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/chassis.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/chassis.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="flange_kfl08">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/flange_kfl08.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/flange_kfl08.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="part_1_bearing">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_1_bearing.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_1_bearing.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="part_3_bearing">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="part_3_bearing_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="part_3_bearing_3">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_3.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="part_3_bearing_4">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_4.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="part_3_bearing_5">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_5.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_5.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="part_3_bearing_6">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_6.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_6.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="part_3_bearing_7">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_7.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/part_3_bearing_7.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="grub_m2_5">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/grub_m2_5.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/grub_m2_5.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="grub_m2_5_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/grub_m2_5_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/grub_m2_5_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_front_pannel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1.0631" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/left_front_pannel.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/left_front_pannel.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_rear_pannel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1.1885" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/left_rear_pannel.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/left_rear_pannel.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_front_pannel_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1.0631" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/left_front_pannel_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/left_front_pannel_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_rear_pannel_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1.1885" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/left_rear_pannel_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/left_rear_pannel_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="top_rear_pannel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1.4784" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/top_rear_pannel.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/top_rear_pannel.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="top_front_pannel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="2.198" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/top_front_pannel.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/top_front_pannel.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="front_mid_pannel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.9795" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/front_mid_pannel.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/front_mid_pannel.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rear_pannel">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1.9807" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/rear_pannel.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/rear_pannel.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="chassis_mounting_plate">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="3.7565" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/chassis_mounting_plate.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/chassis_mounting_plate.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="front_full_module_v2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="2.6037" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/front_full_module_v2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/front_full_module_v2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="front_mid_plane">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1.4578" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/front_mid_plane.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/front_mid_plane.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="m6_rod_end_female">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/m6_rod_end_female.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/m6_rod_end_female.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="m6_rod_end_ball">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/m6_rod_end_ball.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/m6_rod_end_ball.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="component26">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component26.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component26.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="m6_rod_end_female_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/m6_rod_end_female_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/m6_rod_end_female_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rocker_tube_square">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.3146" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/rocker_tube_square.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/rocker_tube_square.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="square_tube_pivot_mount">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.422" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/square_tube_pivot_mount.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/square_tube_pivot_mount.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="bogie_connector_square_tube">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.3585" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_connector_square_tube.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_connector_square_tube.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="bogie_tube_square">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1401" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_tube_square.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_tube_square.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="square_tube_mount">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.3478" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/square_tube_mount.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/square_tube_mount.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="bogie_tube_square_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1401" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_tube_square_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_tube_square_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="motor_mount_square_tube">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.2336" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="motor_mount_square_tube_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.2336" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="motor_mount_square_tube_3">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.2336" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube_3.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="dhil_hub_v4_1">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1585" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="component1_4">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_4.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="dhil_hub_v4_1_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1585" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="component1_5">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_5.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_5.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="dhil_hub_v4_1_3">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1585" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1_3.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="component1_6">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_6.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_6.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="bogie_shaft">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0579" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_shaft.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_shaft.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="component26_3">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component26_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component26_3.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="square_tube_pivot_mount_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.422" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/square_tube_pivot_mount_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/square_tube_pivot_mount_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="bogie_connector_square_tube_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.3585" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_connector_square_tube_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_connector_square_tube_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="bogie_tube_square_3">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1401" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_tube_square_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_tube_square_3.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="square_tube_mount_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.3478" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/square_tube_mount_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/square_tube_mount_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="bogie_tube_square_4">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1401" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_tube_square_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_tube_square_4.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rocker_tube_square_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.3146" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/rocker_tube_square_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/rocker_tube_square_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="motor_mount_square_tube_4">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.2336" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube_4.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="motor_mount_square_tube_5">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.2336" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube_5.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube_5.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="motor_mount_square_tube_6">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.2336" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube_6.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/motor_mount_square_tube_6.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="dhil_hub_v4_1_4">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1585" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1_4.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="component1_10">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_10.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_10.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="dhil_hub_v4_1_5">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1585" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1_5.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1_5.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="component1_11">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_11.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_11.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="dhil_hub_v4_1_6">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1585" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1_6.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/dhil_hub_v4_1_6.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="component1_12">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_12.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component1_12.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="bogie_shaft_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0579" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_shaft_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="aluminum_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/bogie_shaft_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="m6_rod_end_female_3">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/m6_rod_end_female_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/m6_rod_end_female_3.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="component26_4">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component26_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/component26_4.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="m6_rod_end_female_4">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.05" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/m6_rod_end_female_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/m6_rod_end_female_4.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="42x32x20_bearing">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0908" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/42x32x20_bearing.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/42x32x20_bearing.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="42x32x20_bearing_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0908" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/42x32x20_bearing_2.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/42x32x20_bearing_2.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="42x32x20_bearing_3">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0908" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/42x32x20_bearing_3.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/42x32x20_bearing_3.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="42x32x20_bearing_4">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.0908" />
+      <inertia ixx="0.01" iyy="0.01" izz="0.01" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/42x32x20_bearing_4.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4/rover_final_assembly_urdf/meshes/42x32x20_bearing_4.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rigid_1" type="fixed">
+    <parent link="base_link" />
+    <child link="flange_kfl08" />
+    <origin xyz="0.115 -0.03815 -0.11029" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="suspension_rocker_left_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="square_tube_pivot_mount" />
+    <origin xyz="0.0 -0.35565 -0.19479" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.1415" upper="3.1415" effort="100" velocity="10" />
+  </joint>
+  <joint name="rigid_5" type="fixed">
+    <parent link="square_tube_pivot_mount" />
+    <child link="component26_3" />
+    <origin xyz="-0.0 -0.36315 -0.08979" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_6" type="fixed">
+    <parent link="component26_3" />
+    <child link="m6_rod_end_ball" />
+    <origin xyz="0.0 -0.32215 -0.08979" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="suspension_rocker_right_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="square_tube_pivot_mount_2" />
+    <origin xyz="0.0 0.27935 -0.19479" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.1415" upper="3.1415" effort="100" velocity="10" />
+  </joint>
+  <joint name="suspension_bogie_left_joint" type="continuous">
+    <parent link="bogie_connector_square_tube" />
+    <child link="square_tube_mount" />
+    <origin xyz="-0.24134 -0.35565 -0.33413" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.1415" upper="3.1415" effort="100" velocity="10" />
+  </joint>
+  <joint name="suspension_bogie_right_joint" type="continuous">
+    <parent link="bogie_connector_square_tube_2" />
+    <child link="square_tube_mount_2" />
+    <origin xyz="-0.24134 0.27935 -0.33413" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.1415" upper="3.1415" effort="100" velocity="10" />
+  </joint>
+  <joint name="rigid_25" type="fixed">
+    <parent link="base_link" />
+    <child link="42x32x20_bearing" />
+    <origin xyz="0.0 -0.32965 -0.19479" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_26" type="fixed">
+    <parent link="base_link" />
+    <child link="42x32x20_bearing_2" />
+    <origin xyz="0.0 -0.35465 -0.19479" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_27" type="fixed">
+    <parent link="base_link" />
+    <child link="42x32x20_bearing_3" />
+    <origin xyz="0.0 0.25335 -0.19479" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_28" type="fixed">
+    <parent link="base_link" />
+    <child link="42x32x20_bearing_4" />
+    <origin xyz="-0.0 0.27835 -0.19479" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_3_27" type="fixed">
+    <parent link="base_link" />
+    <child link="left_front_pannel" />
+    <origin xyz="0.0 -0.28815 -0.19479" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_4" type="fixed">
+    <parent link="base_link" />
+    <child link="left_rear_pannel" />
+    <origin xyz="0.0 -0.28815 -0.19479" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_5_29" type="fixed">
+    <parent link="base_link" />
+    <child link="left_front_pannel_2" />
+    <origin xyz="0.0 0.21185 -0.19479" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_6_30" type="fixed">
+    <parent link="base_link" />
+    <child link="left_rear_pannel_2" />
+    <origin xyz="-0.0 0.21185 -0.19479" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_9_31" type="fixed">
+    <parent link="base_link" />
+    <child link="top_rear_pannel" />
+    <origin xyz="0.1275 -0.03815 -0.11079" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_10" type="fixed">
+    <parent link="base_link" />
+    <child link="top_front_pannel" />
+    <origin xyz="0.1275 -0.03815 -0.11079" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_11_33" type="fixed">
+    <parent link="base_link" />
+    <child link="front_mid_pannel" />
+    <origin xyz="-0.3 0.21185 -0.23486" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_12_34" type="fixed">
+    <parent link="base_link" />
+    <child link="rear_pannel" />
+    <origin xyz="0.3 -0.03815 -0.36079" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_13" type="fixed">
+    <parent link="base_link" />
+    <child link="chassis_mounting_plate" />
+    <origin xyz="0.3 -0.03815 -0.33579" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_15" type="fixed">
+    <parent link="base_link" />
+    <child link="front_full_module_v2" />
+    <origin xyz="-0.3 0.03685 -0.11079" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_16" type="fixed">
+    <parent link="base_link" />
+    <child link="front_mid_plane" />
+    <origin xyz="-0.172 -0.03815 -0.12129" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="ball_2" type="fixed">
+    <parent link="m6_rod_end_female" />
+    <child link="m6_rod_end_ball" />
+    <origin xyz="0.0 -0.32215 -0.08979" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_2" type="fixed">
+    <parent link="m6_rod_end_female" />
+    <child link="component26" />
+    <origin xyz="0.0145 -0.32215 -0.08979" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_3_41" type="fixed">
+    <parent link="component26" />
+    <child link="m6_rod_end_female_2" />
+    <origin xyz="0.08 -0.32215 -0.08979" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="wheel_left_rear_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="dhil_hub_v4_1" />
+    <origin xyz="-0.49134 -0.52145 -0.47847" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="rigid_1_64" type="fixed">
+    <parent link="base_link" />
+    <child link="component1_4" />
+    <origin xyz="-0.48097 -0.40225 -0.47243" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="wheel_right_front_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="dhil_hub_v4_1_2" />
+    <origin xyz="0.5 0.44315 -0.48347" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="rigid_1_67" type="fixed">
+    <parent link="base_link" />
+    <child link="component1_5" />
+    <origin xyz="0.48963 0.32395 -0.47743" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="wheel_right_middle_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="dhil_hub_v4_1_3" />
+    <origin xyz="0.00866 0.44315 -0.47847" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="rigid_1_70" type="fixed">
+    <parent link="base_link" />
+    <child link="component1_6" />
+    <origin xyz="-0.00171 0.32395 -0.47243" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_2_73" type="fixed">
+    <parent link="square_tube_pivot_mount" />
+    <child link="bogie_connector_square_tube" />
+    <origin xyz="-0.02598 -0.33315 -0.20979" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_4_74" type="fixed">
+    <parent link="square_tube_mount" />
+    <child link="bogie_tube_square" />
+    <origin xyz="-0.26732 -0.33315 -0.34913" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_5_75" type="fixed">
+    <parent link="square_tube_mount" />
+    <child link="bogie_tube_square_2" />
+    <origin xyz="-0.21536 -0.33315 -0.34913" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_6_76" type="fixed">
+    <parent link="bogie_tube_square_2" />
+    <child link="motor_mount_square_tube" />
+    <origin xyz="-0.05811 -0.33315 -0.43992" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_7_77" type="fixed">
+    <parent link="rocker_tube_square" />
+    <child link="motor_mount_square_tube_2" />
+    <origin xyz="0.43323 -0.33315 -0.44492" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_15_82" type="fixed">
+    <parent link="bogie_connector_square_tube" />
+    <child link="bogie_shaft" />
+    <origin xyz="-0.24134 -0.30215 -0.33413" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="wheel_left_front_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="dhil_hub_v4_1_4" />
+    <origin xyz="-0.49134 0.44315 -0.47847" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="rigid_1_105" type="fixed">
+    <parent link="base_link" />
+    <child link="component1_10" />
+    <origin xyz="-0.50175 0.32395 -0.48443" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="wheel_left_middle_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="dhil_hub_v4_1_5" />
+    <origin xyz="0.00866 -0.52145 -0.47847" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="rigid_1_108" type="fixed">
+    <parent link="base_link" />
+    <child link="component1_11" />
+    <origin xyz="0.01908 -0.40225 -0.48443" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="wheel_right_rear_joint" type="continuous">
+    <parent link="base_link" />
+    <child link="dhil_hub_v4_1_6" />
+    <origin xyz="0.503 -0.52145 -0.47827" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="rigid_1_111" type="fixed">
+    <parent link="base_link" />
+    <child link="component1_12" />
+    <origin xyz="0.49258 -0.40225 -0.47231" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_1_113" type="fixed">
+    <parent link="square_tube_pivot_mount_2" />
+    <child link="bogie_connector_square_tube_2" />
+    <origin xyz="-0.02598 0.25685 -0.20979" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_3_114" type="fixed">
+    <parent link="square_tube_mount_2" />
+    <child link="bogie_tube_square_3" />
+    <origin xyz="-0.26732 0.25685 -0.34913" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_4_115" type="fixed">
+    <parent link="square_tube_mount_2" />
+    <child link="bogie_tube_square_4" />
+    <origin xyz="-0.21536 0.25685 -0.34913" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_5_116" type="fixed">
+    <parent link="square_tube_pivot_mount_2" />
+    <child link="rocker_tube_square_2" />
+    <origin xyz="0.02598 0.25685 -0.20979" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_6_117" type="fixed">
+    <parent link="rocker_tube_square_2" />
+    <child link="motor_mount_square_tube_4" />
+    <origin xyz="0.43323 0.25685 -0.44492" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_7_118" type="fixed">
+    <parent link="bogie_tube_square_4" />
+    <child link="motor_mount_square_tube_5" />
+    <origin xyz="-0.05811 0.25685 -0.43992" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_8_119" type="fixed">
+    <parent link="bogie_tube_square_3" />
+    <child link="motor_mount_square_tube_6" />
+    <origin xyz="-0.42457 0.25685 -0.43992" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_16_123" type="fixed">
+    <parent link="bogie_connector_square_tube_2" />
+    <child link="bogie_shaft_2" />
+    <origin xyz="-0.24134 0.28785 -0.33413" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_2_126" type="fixed">
+    <parent link="m6_rod_end_female_3" />
+    <child link="component26_4" />
+    <origin xyz="0.0145 0.24585 -0.08979" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="rigid_3_127" type="fixed">
+    <parent link="component26_4" />
+    <child link="m6_rod_end_female_4" />
+    <origin xyz="0.08 0.24585 -0.08979" rpy="0.0 0.0 0.0" />
+  </joint>
+  <joint name="joint_part_1_bearing_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="part_1_bearing" />
+    <origin xyz="0.115 -0.038147 -0.107192" rpy="2.256438 1.570796 0.0" />
+  </joint>
+  <joint name="joint_part_3_bearing_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="part_3_bearing" />
+    <origin xyz="0.121385 -0.040365 -0.106703" rpy="0.275618 1.14899 -1.600785" />
+  </joint>
+  <joint name="joint_part_3_bearing_2_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="part_3_bearing_2" />
+    <origin xyz="0.120715 -0.034538 -0.106703" rpy="0.275618 1.14899 -0.703187" />
+  </joint>
+  <joint name="joint_part_3_bearing_3_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="part_3_bearing_3" />
+    <origin xyz="0.115742 -0.031429 -0.106703" rpy="0.275618 1.14899 0.194411" />
+  </joint>
+  <joint name="joint_part_3_bearing_4_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="part_3_bearing_4" />
+    <origin xyz="0.11021 -0.033378 -0.106703" rpy="0.275618 1.14899 1.092008" />
+  </joint>
+  <joint name="joint_part_3_bearing_5_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="part_3_bearing_5" />
+    <origin xyz="0.108285 -0.038918 -0.106703" rpy="0.275618 1.14899 1.989606" />
+  </joint>
+  <joint name="joint_part_3_bearing_6_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="part_3_bearing_6" />
+    <origin xyz="0.111417 -0.043877 -0.106703" rpy="0.275618 1.14899 2.887204" />
+  </joint>
+  <joint name="joint_part_3_bearing_7_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="part_3_bearing_7" />
+    <origin xyz="0.117247 -0.044521 -0.106703" rpy="0.275618 1.14899 -2.498383" />
+  </joint>
+  <joint name="joint_grub_m2_5_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="grub_m2_5" />
+    <origin xyz="0.111146 -0.043319 -0.101143" rpy="-1.570796 0.0 -0.640349" />
+  </joint>
+  <joint name="joint_grub_m2_5_2_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="grub_m2_5_2" />
+    <origin xyz="0.109828 -0.034293 -0.101143" rpy="-1.570796 0.173676 -2.211146" />
+  </joint>
+  <joint name="joint_m6_rod_end_female_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="m6_rod_end_female" />
+    <origin xyz="-0.0 -0.322147 -0.126793" rpy="0.0 0.0 -0.0" />
+  </joint>
+  <joint name="joint_m6_rod_end_female_3_to_base" type="fixed">
+    <parent link="base_link" />
+    <child link="m6_rod_end_female_3" />
+    <origin xyz="-0.0 0.245853 -0.126793" rpy="0.0 0.0 -0.0" />
+  </joint>
+  <joint name="rigid_rocker_left_mount" type="fixed">
+    <parent link="square_tube_pivot_mount" />
+    <child link="rocker_tube_square" />
+    <origin xyz="0.02598 -0.25685 -0.20979" rpy="0 0 0" />
+  </joint>
+  <joint name="rigid_motor_mount_3_mount" type="fixed">
+    <parent link="bogie_tube_square" />
+    <child link="motor_mount_square_tube_3" />
+    <origin xyz="-0.42457 -0.25685 -0.43992" rpy="0 0 0" />
+  </joint>
+</robot>

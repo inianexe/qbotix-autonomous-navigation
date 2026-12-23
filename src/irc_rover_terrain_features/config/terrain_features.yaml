@@ -1,0 +1,5 @@
+terrain_features:
+  ros__parameters:
+    input_topic: /terrain/elevation
+    output_topic: /terrain/features
+    roughness_radius: 2

@@ -1,0 +1,490 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="rover_final_assembly">
+  <!-- ==================== MATERIALS ==================== -->
+  <material name="chassis_gray">
+    <color rgba="0.6 0.6 0.6 1.0" />
+  </material>
+  <material name="wheel_dark_gray">
+    <color rgba="0.25 0.25 0.25 1.0" />
+  </material>
+  <material name="suspension_silver">
+    <color rgba="0.75 0.75 0.75 1.0" />
+  </material>
+  <material name="aluminum_silver">
+    <color rgba="0.82 0.82 0.85 1.0" />
+  </material>
+  <material name="mount_bracket_dark">
+    <color rgba="0.3 0.3 0.32 1.0" />
+  </material>
+  <material name="livox_silver">
+    <color rgba="0.78 0.80 0.82 1.0" />
+  </material>
+  <material name="livox_dome_blue">
+    <color rgba="0.12 0.22 0.55 1.0" />
+  </material>
+  <material name="livox_cap_black">
+    <color rgba="0.1 0.1 0.1 1.0" />
+  </material>
+
+  <!-- ==================== BASE LINK ==================== -->
+  <!-- Main Chassis body containing rover chassis, fixed mounts, bearings, deck, and robotic arm -->
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-0.157 -0.038 0.322" rpy="0 0 0" />
+      <mass value="50.0" />
+      <inertia ixx="3.5" iyy="4.5" izz="5.0" ixy="0.0" ixz="0.0" iyz="0.0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/chassis.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 -0.038 -0.235" rpy="0 0 0" />
+      <geometry>
+        <box size="0.60 0.50 0.25" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- ==================== SUSPENSION JOINTS (ROCKER-BOGIE) ==================== -->
+  <!-- Left Rocker Joint (locomotion - suspension main pivot) -->
+  <joint name="suspension_rocker_left_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="suspension_rocker_left_link" />
+    <origin xyz="0.0 -0.35565 -0.19479" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.5236" upper="0.5236" effort="100.0" velocity="1.0" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <link name="suspension_rocker_left_link">
+    <inertial>
+      <origin xyz="0.128 0.03 -0.092" rpy="0 0 0" />
+      <mass value="3.5" />
+      <inertia ixx="0.08" iyy="0.15" izz="0.08" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/rocker_left.stl" scale="1 1 1" />
+      </geometry>
+      <material name="suspension_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/rocker_left.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Right Rocker Joint (locomotion - suspension main pivot) -->
+  <joint name="suspension_rocker_right_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="suspension_rocker_right_link" />
+    <origin xyz="0.0 0.27935 -0.19479" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.5236" upper="0.5236" effort="100.0" velocity="1.0" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <link name="suspension_rocker_right_link">
+    <inertial>
+      <origin xyz="0.128 -0.025 -0.083" rpy="0 0 0" />
+      <mass value="3.5" />
+      <inertia ixx="0.08" iyy="0.15" izz="0.08" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/rocker_right.stl" scale="1 1 1" />
+      </geometry>
+      <material name="suspension_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/rocker_right.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Left Bogie Joint (locomotion - bogie pivot on rocker rear) -->
+  <joint name="suspension_bogie_left_joint" type="revolute">
+    <parent link="suspension_rocker_left_link" />
+    <child link="suspension_bogie_left_link" />
+    <origin xyz="-0.24134 0.0 -0.13934" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.5236" upper="0.5236" effort="100.0" velocity="1.0" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <link name="suspension_bogie_left_link">
+    <inertial>
+      <origin xyz="0.0 0.023 -0.075" rpy="0 0 0" />
+      <mass value="2.5" />
+      <inertia ixx="0.05" iyy="0.10" izz="0.05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/bogie_left.stl" scale="1 1 1" />
+      </geometry>
+      <material name="suspension_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/bogie_left.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Right Bogie Joint (locomotion - bogie pivot on rocker rear) -->
+  <joint name="suspension_bogie_right_joint" type="revolute">
+    <parent link="suspension_rocker_right_link" />
+    <child link="suspension_bogie_right_link" />
+    <origin xyz="-0.24134 0.0 -0.13934" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-0.5236" upper="0.5236" effort="100.0" velocity="1.0" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <link name="suspension_bogie_right_link">
+    <inertial>
+      <origin xyz="0.0 -0.023 -0.075" rpy="0 0 0" />
+      <mass value="2.5" />
+      <inertia ixx="0.05" iyy="0.10" izz="0.05" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/bogie_right.stl" scale="1 1 1" />
+      </geometry>
+      <material name="suspension_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/bogie_right.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- ==================== WHEEL JOINTS (LOCOMOTION) ==================== -->
+  <!-- Left Front Wheel -->
+  <joint name="wheel_left_front_joint" type="continuous">
+    <parent link="suspension_rocker_left_link" />
+    <child link="wheel_left_front_link" />
+    <origin xyz="0.503 -0.1658 -0.28348" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="wheel_left_front_link">
+    <inertial>
+      <origin xyz="0 0.082 0" rpy="0 0 0" />
+      <mass value="1.5" />
+      <inertia ixx="0.02" iyy="0.035" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/wheel_left_front.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0.082 0" rpy="1.570796 0 0" />
+      <geometry>
+        <cylinder radius="0.155" length="0.168" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Left Middle Wheel -->
+  <joint name="wheel_left_middle_joint" type="continuous">
+    <parent link="suspension_bogie_left_link" />
+    <child link="wheel_left_middle_link" />
+    <origin xyz="0.25 -0.1658 -0.14434" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="wheel_left_middle_link">
+    <inertial>
+      <origin xyz="0 0.082 0" rpy="0 0 0" />
+      <mass value="1.5" />
+      <inertia ixx="0.02" iyy="0.035" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/wheel_left_middle.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0.082 0" rpy="1.570796 0 0" />
+      <geometry>
+        <cylinder radius="0.155" length="0.168" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Left Rear Wheel -->
+  <joint name="wheel_left_rear_joint" type="continuous">
+    <parent link="suspension_bogie_left_link" />
+    <child link="wheel_left_rear_link" />
+    <origin xyz="-0.25 -0.1658 -0.14434" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="wheel_left_rear_link">
+    <inertial>
+      <origin xyz="0 0.082 0" rpy="0 0 0" />
+      <mass value="1.5" />
+      <inertia ixx="0.02" iyy="0.035" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/wheel_left_rear.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 0.082 0" rpy="1.570796 0 0" />
+      <geometry>
+        <cylinder radius="0.155" length="0.168" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Right Front Wheel -->
+  <joint name="wheel_right_front_joint" type="continuous">
+    <parent link="suspension_rocker_right_link" />
+    <child link="wheel_right_front_link" />
+    <origin xyz="0.5 0.1638 -0.28868" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="wheel_right_front_link">
+    <inertial>
+      <origin xyz="0 -0.082 0" rpy="0 0 0" />
+      <mass value="1.5" />
+      <inertia ixx="0.02" iyy="0.035" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/wheel_right_front.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 -0.082 0" rpy="1.570796 0 0" />
+      <geometry>
+        <cylinder radius="0.155" length="0.168" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Right Middle Wheel -->
+  <joint name="wheel_right_middle_joint" type="continuous">
+    <parent link="suspension_bogie_right_link" />
+    <child link="wheel_right_middle_link" />
+    <origin xyz="0.25 0.1638 -0.14434" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="wheel_right_middle_link">
+    <inertial>
+      <origin xyz="0 -0.082 0" rpy="0 0 0" />
+      <mass value="1.5" />
+      <inertia ixx="0.02" iyy="0.035" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/wheel_right_middle.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 -0.082 0" rpy="1.570796 0 0" />
+      <geometry>
+        <cylinder radius="0.155" length="0.168" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- Right Rear Wheel -->
+  <joint name="wheel_right_rear_joint" type="continuous">
+    <parent link="suspension_bogie_right_link" />
+    <child link="wheel_right_rear_link" />
+    <origin xyz="-0.25 0.1638 -0.14434" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <link name="wheel_right_rear_link">
+    <inertial>
+      <origin xyz="0 -0.082 0" rpy="0 0 0" />
+      <mass value="1.5" />
+      <inertia ixx="0.02" iyy="0.035" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/wheel_right_rear.stl" scale="1 1 1" />
+      </geometry>
+      <material name="chassis_gray" />
+    </visual>
+    <collision>
+      <origin xyz="0 -0.082 0" rpy="1.570796 0 0" />
+      <geometry>
+        <cylinder radius="0.155" length="0.168" />
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- ==================== FRONT LIDAR MOUNT & LIVOX MID-360 ==================== -->
+  <!-- LiDAR Mount fixed to the front chassis plate at the red marked position -->
+  <link name="lidar_mount_link">
+    <inertial>
+      <origin xyz="0.056 0 0" rpy="0 0 0" />
+      <mass value="0.45" />
+      <inertia ixx="0.001" iyy="0.0015" izz="0.0015" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/lidar_mount.stl" scale="1 1 1" />
+      </geometry>
+      <material name="mount_bracket_dark" />
+    </visual>
+    <collision>
+      <origin xyz="0.04 0 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.08 0.11 0.08" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="lidar_mount_joint" type="fixed">
+    <parent link="base_link" />
+    <child link="lidar_mount_link" />
+    <origin xyz="0.297 -0.03815 -0.210" rpy="0.0 0.0 0.0" />
+  </joint>
+
+  <!-- Livox Mid-360 LiDAR Base Link (tilted 30 deg / 0.523599 rad pitch down for ground + obstacle mapping) -->
+  <link name="livox_base_link">
+    <inertial>
+      <origin xyz="0 0 0.03" rpy="0 0 0" />
+      <mass value="0.265" />
+      <inertia ixx="0.0002" iyy="0.0002" izz="0.0002" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="file:///home/aruna/Downloads/ro4(final)/ro4/rover_final_assembly_urdf/meshes/livox_mid360.stl" scale="1 1 1" />
+      </geometry>
+      <material name="livox_silver" />
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.03" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius="0.0325" length="0.060" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="livox_base_joint" type="fixed">
+    <parent link="lidar_mount_link" />
+    <child link="livox_base_link" />
+    <origin xyz="0.075 0.0 0.015" rpy="0.0 0.523599 0.0" />
+  </joint>
+
+  <!-- Livox Optical Sensor Frame (standard FAST-LIO / IRC point cloud mapping reference) -->
+  <link name="livox_frame" />
+  <joint name="livox_frame_joint" type="fixed">
+    <parent link="livox_base_link" />
+    <child link="livox_frame" />
+    <origin xyz="0 0 0.038" rpy="0 0 0" />
+  </joint>
+
+  <!-- ==================== ROBOTIC ARM JOINTS ==================== -->
+  <!-- Arm Base (Turntable / Yaw Joint) -->
+  <joint name="arm_base_joint" type="revolute">
+    <parent link="base_link" />
+    <child link="arm_base_link" />
+    <origin xyz="-0.232 -0.03815 -0.09079" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-3.1415" upper="3.1415" effort="50.0" velocity="1.0" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <link name="arm_base_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="2.0" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+
+  <!-- Arm Shoulder Joint (Pitch) -->
+  <joint name="arm_shoulder_joint" type="revolute">
+    <parent link="arm_base_link" />
+    <child link="arm_link_1" />
+    <origin xyz="-0.00866 -0.09365 0.0775" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-1.5708" upper="1.5708" effort="50.0" velocity="1.0" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <link name="arm_link_1">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1.8" />
+      <inertia ixx="0.02" iyy="0.02" izz="0.02" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+
+  <!-- Arm Elbow Joint (Pitch) -->
+  <joint name="arm_elbow_joint" type="revolute">
+    <parent link="arm_link_1" />
+    <child link="arm_link_2" />
+    <origin xyz="-0.53621 0.0305 0.31252" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.3562" upper="2.3562" effort="50.0" velocity="1.0" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <link name="arm_link_2">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="1.5" />
+      <inertia ixx="0.015" iyy="0.015" izz="0.015" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+
+  <!-- Arm Wrist Joint (Pitch) -->
+  <joint name="arm_wrist_joint" type="revolute">
+    <parent link="arm_link_2" />
+    <child link="arm_wrist_link" />
+    <origin xyz="0.14985 0.033 0.55927" rpy="0.0 0.0 0.0" />
+    <axis xyz="0 1 0" />
+    <limit lower="-3.1415" upper="3.1415" effort="20.0" velocity="1.0" />
+    <dynamics damping="0.2" friction="0.05" />
+  </joint>
+  <link name="arm_wrist_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.8" />
+      <inertia ixx="0.005" iyy="0.005" izz="0.005" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+
+  <!-- Arm Gripper Joint -->
+  <joint name="arm_gripper_joint" type="revolute">
+    <parent link="arm_wrist_link" />
+    <child link="arm_gripper_link" />
+    <origin xyz="-0.05083 0.0 -0.08162" rpy="0.0 0.0 0.0" />
+    <axis xyz="1 0 0" />
+    <limit lower="0.0" upper="1.0" effort="20.0" velocity="1.0" />
+    <dynamics damping="0.1" friction="0.05" />
+  </joint>
+  <link name="arm_gripper_link">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.5" />
+      <inertia ixx="0.002" iyy="0.002" izz="0.002" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+  </link>
+</robot>

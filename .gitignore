@@ -1,0 +1,25 @@
+# ROS build products and recordings
+build/
+install/
+log/
+*.mcap
+*.db3
+*.pcd
+*.bt
+*.ot
+# Diagnostics and Python caches
+diagnostics_*/
+*.gv
+*.log
+__pycache__/
+.pytest_cache/
+*.py[cod]
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+.deps/
+
+*.egg-info/
